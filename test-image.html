@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Image Test</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #000508, #001122);
+            color: white;
+            padding: 2rem;
+            margin: 0;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .test-image {
+            width: 300px;
+            height: 360px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 3px solid #7209B7;
+            margin: 2rem auto;
+            display: block;
+            box-shadow: 0 20px 40px rgba(114, 9, 183, 0.3);
+        }
+        .status {
+            padding: 1rem;
+            border-radius: 10px;
+            margin: 1rem 0;
+            border-left: 4px solid;
+        }
+        .success { 
+            background: rgba(0, 255, 0, 0.1); 
+            border-color: #00ff00;
+            color: #00ff88;
+        }
+        .error { 
+            background: rgba(255, 0, 0, 0.1); 
+            border-color: #ff0000;
+            color: #ff6666;
+        }
+        .pending { 
+            background: rgba(255, 255, 0, 0.1); 
+            border-color: #ffff00;
+            color: #ffff88;
+        }
+        .code { 
+            background: rgba(199, 125, 255, 0.2);
+            padding: 0.5rem;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+        }
+        .btn {
+            background: linear-gradient(135deg, #7209B7, #C77DFF);
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 1rem;
+            transition: transform 0.3s ease;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🖼️ Professional Headshot Test</h1>
+        <p>Testing your new professional image for the portfolio</p>
+
+        <div class="status pending" id="status">
+            <h3>⏳ Loading Image...</h3>
+            <p>Path: <span class="code">Images/professional-headshot.jpg</span></p>
+        </div>
+
+        <img src="Images/professional-headshot.jpg" 
+             alt="Professional Headshot" 
+             class="test-image"
+             id="testImage"
+             onload="imageLoaded()" 
+             onerror="imageError()">
+
+        <div id="instructions" style="display: none;">
+            <h3>📝 Next Steps:</h3>
+            <a href="index.html" class="btn">View Full Portfolio →</a>
+        </div>
+    </div>
+
+    <script>
+        function imageLoaded() {
+            const status = document.getElementById('status');
+            const instructions = document.getElementById('instructions');
+            
+            status.className = 'status success';
+            status.innerHTML = `
+                <h3>✅ SUCCESS!</h3>
+                <p>Your professional headshot loaded perfectly!</p>
+                <p>The image is ready for your portfolio with spotlight effects.</p>
+            `;
+            
+            instructions.style.display = 'block';
+        }
+        
+        function imageError() {
+            const status = document.getElementById('status');
+            
+            status.className = 'status error';
+            status.innerHTML = `
+                <h3>❌ Image Not Found</h3>
+                <p><strong>Please follow these steps:</strong></p>
+                <ol style="text-align: left; max-width: 500px; margin: 0 auto;">
+                    <li>Right-click the image in the conversation</li>
+                    <li>Select "Save image as..."</li>
+                    <li>Navigate to: <span class="code">d:\\portfolio\\Images\\</span></li>
+                    <li>Save as: <span class="code">professional-headshot.jpg</span></li>
+                    <li>Refresh this page</li>
+                </ol>
+            `;
+        }
+
+        // Auto-retry after 2 seconds if image fails
+        setTimeout(() => {
+            const img = document.getElementById('testImage');
+            if (!img.complete || img.naturalHeight === 0) {
+                img.src = img.src + '?t=' + new Date().getTime();
+            }
+        }, 2000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+Here's a comprehensive requirements document for your Motoko WebAssembly Purple portfolio project:
+
+# Project Requirements: Motoko WebAssembly Purple Portfolio
+
+## 📋 Project Overview
+**Project Name:** Nerain Prakash I J - Full Stack Developer Portfolio  
+**Technology Stack:** HTML5, CSS3, JavaScript (ES6+)  
+**Design Theme:** Motoko WebAssembly Purple with Glassmorphism & 3D Effects  
+**Responsive Framework:** Mobile-first responsive design  
+
+## 🎨 Visual Design Requirements
+
+### Color Palette Implementation
+**Navy Foundation (70% coverage):**
+- Primary Background: `#000508` (Pure Navy Black)
+- Section Backgrounds: `#001122` (Deep Midnight)
+- Card Backgrounds: `#001A2E` (Very Deep Navy)
+- Secondary Elements: `#002B47` (Dark Navy)
+- Text Containers: `#134E6F` (Medium Navy)
+
+**Purple Accent Gradient (30% coverage):**
+- Deep Elements: `#240046` (Very Dark Purple)
+- Interactive Elements: `#7209B7` (Deep Magenta)
+- Highlights & CTAs: `#C77DFF` (IC Purple Light)
+
+### Glassmorphism Effects
+- **Background Blur:** `backdrop-filter: blur(10-20px)`
+- **Translucency:** `rgba(255,255,255,0.05-0.15)` overlays
+- **Border Styling:** `1px solid rgba(199,125,255,0.3)`
+- **Shadow Effects:** `0 8px 32px rgba(0,0,0,0.3)`
+- **Border Radius:** `12-20px` for cards, `8px` for buttons
+
+### 3D CSS Effects
+- **Hover Transforms:** `transform: rotateY(5deg) rotateX(5deg) translateZ(20px)`
+- **Depth Layering:** Multiple z-index levels (10, 20, 30, 40)
+- **Parallax Scrolling:** Background elements moving at 0.5x speed
+- **Transition Timing:** `transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1)`
+
+## 📱 Content Structure Requirements
+
+### Hero Section
+- **Name Display:** "Nerain Prakash I J" with gradient text effect
+- **Title:** "Full Stack Web Developer" with typing animation
+- **Profile Image:** Circular frame with glassmorphism border
+- **Background:** Animated purple particles/geometric shapes
+
+### Contact Information
+- **Phone:** Clickable with tel: protocol
+- **Email:** Clickable with mailto: protocol  
+- **LinkedIn:** External link with icon
+- **Location:** LICET, Chennai (optional)
+
+### Skills Section
+**Technical Skills:**
+- JavaScript (ES6+, React, Node.js)
+- Python (TensorFlow, FastAPI, Django)
+- Docker & Kubernetes
+- Database Management (MongoDB, PostgreSQL)
+- Version Control (Git, GitHub)
+- Machine Learning & AI
+
+### Education Details
+- **Degree:** B.E. Computer Science Engineering
+- **Institution:** LICET (Loyola-ICAM College of Engineering and Technology)
+- **Duration:** 2023–2027
+- **Current Status:** 3rd Year Student
+
+### Project Showcase
+1. **Part-Time Job Website**
+   - Description: Job portal with user authentication
+   - Tech Stack: HTML, CSS, JavaScript, PHP
+   
+2. **Face Recognition Website**
+   - Description: Real-time face detection and recognition
+   - Tech Stack: Python, OpenCV, TensorFlow
+   
+3. **Deepfake Detection System**
+   - Description: AI-powered deepfake detection
+   - Tech Stack: Python, Deep Learning, Computer Vision
+
+### Certificates & Workshops
+- Technical certifications display
+- Workshop participation records
+- Achievement badges with glassmorphism styling
+
+## 🔧 Technical Requirements
+
+### HTML Structure
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nerain Prakash I J - Full Stack Developer</title>
+</head>
+<body>
+    <nav class="glass-nav"></nav>
+    <main>
+        <section id="hero" class="hero-section"></section>
+        <section id="about" class="about-section"></section>
+        <section id="skills" class="skills-section"></section>
+        <section id="projects" class="projects-section"></section>
+        <section id="education" class="education-section"></section>
+        <section id="contact" class="contact-section"></section>
+    </main>
+</body>
+</html>
+```
+
+### CSS Architecture
+- **Base Styles:** Reset, typography, color variables
+- **Layout Styles:** Grid, flexbox, responsive breakpoints
+- **Component Styles:** Cards, buttons, navigation
+- **Effect Styles:** Glassmorphism, 3D transforms, animations
+- **Utility Styles:** Spacing, colors, typography helpers
+
+### JavaScript Functionality
+- **Scroll Animations:** Intersection Observer API
+- **3D Effects:** Mouse tracking for tilt effects
+- **Smooth Scrolling:** Navigation link behavior
+- **Loading Animations:** Page load sequences
+- **Form Handling:** Contact form validation
+
+## 📐 Responsive Design Breakpoints
+- **Mobile:** 320px - 768px
+- **Tablet:** 769px - 1024px  
+- **Desktop:** 1025px - 1440px
+- **Large Desktop:** 1441px+
+
+## 🎯 Typography Requirements
+**Primary Font:** Inter or Poppins
+- **Headings:** 2.5rem - 4rem (responsive)
+- **Body Text:** 1rem - 1.125rem
+- **Small Text:** 0.875rem
+
+**Font Weights:**
+- Light: 300 (secondary text)
+- Regular: 400 (body text)
+- Medium: 500 (emphasis)
+- Bold: 700 (headings)
+
+## ♿ Accessibility Requirements
+- **ARIA Labels:** All interactive elements
+- **Alt Text:** All images and icons
+- **Keyboard Navigation:** Tab order and focus states
+- **Color Contrast:** WCAG 2.1 AA compliance
+- **Screen Reader Support:** Semantic HTML structure
+
+## 🚀 Performance Requirements
+- **Loading Time:** Under 3 seconds on 3G
+- **Image Optimization:** WebP format with fallbacks
+- **CSS/JS Minification:** Production-ready files
+- **Lazy Loading:** Images and non-critical content
+
+## 📂 File Structure
+```
+portfolio/
+├── index.html
+├── css/
+│   ├── base.css
+│   ├── layout.css
+│   ├── components.css
+│   ├── effects.css
+│   └── responsive.css
+├── js/
+│   ├── main.js
+│   ├── animations.js
+│   └── utils.js
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── fonts/
+└── README.md
+```
+
+## 🎨 Animation & Interaction Details
+- **Page Load:** Staggered fade-in animations
+- **Scroll Reveal:** Elements appear with slide-up motion
+- **Hover States:** Subtle glow and transform effects
+- **Button Interactions:** Ripple effects and color transitions
+- **Form Focus:** Glowing borders and label animations
+
+This comprehensive requirements document provides the complete foundation for building your Motoko WebAssembly Purple portfolio with glassmorphism and 3D CSS effects, perfectly suited for showcasing your full stack development skills and projects.

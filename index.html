@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nerain Prakash I J - Full Stack Web Developer</title>
+    <meta name="description" content="Full Stack Web Developer specializing in JavaScript, Python, Machine Learning, and AI. Portfolio showcasing modern web applications and innovative projects.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/effects.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-spinner">
+            <div class="spinner-ring"></div>
+            <div class="loading-text">Loading...</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">NP</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#hero" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Background Elements -->
+    <div class="bg-animation">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="gradient-text">Nerain Prakash I J</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            <span class="typing-text" data-text="Full Stack Web Developer"></span>
+                        </p>
+                        <p class="hero-description">
+                            Passionate about creating innovative web solutions with cutting-edge technologies. 
+                            Specializing in JavaScript, Python, Machine Learning, and AI-powered applications.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary">
+                                <i class="fas fa-code"></i>
+                                View Projects
+                            </a>
+                            <a href="#contact" class="btn btn-secondary">
+                                <i class="fas fa-envelope"></i>
+                                Get In Touch
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="image-container glass-card tilt-3d spotlight-container">
+                            <img src="Images\me.PNG" alt="Nerain Prakash I J - Full Stack Developer" class="profile-image">
+                            <div class="image-overlay"></div>
+                            <div class="spotlight-effect"></div>
+                            <div class="spotlight-glow"></div>
+                        </div>
+                        <div class="floating-icons">
+                            <div class="icon-item js-icon" style="--delay: 0s">
+                                <i class="fab fa-js-square"></i>
+                            </div>
+                            <div class="icon-item" style="--delay: 0.5s">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <div class="icon-item" style="--delay: 1s">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <div class="icon-item" style="--delay: 1.5s">
+                                <i class="fab fa-docker"></i>
+                            </div>
+                            <div class="icon-item node-icon" style="--delay: 2s">
+                                <i class="fab fa-node-js"></i>
+                            </div>
+                            <div class="icon-item database-icon" style="--delay: 2.5s">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="icon-item" style="--delay: 3s">
+                                <i class="fab fa-git-alt"></i>
+                            </div>
+                            <div class="icon-item" style="--delay: 3.5s">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <div class="scroll-arrow">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <span class="scroll-text">Scroll to explore</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">Get to know more about my journey and passion</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text glass-card reveal-left">
+                        <h3>Hello! I'm Nerain Prakash I J</h3>
+                        <p>
+                            A passionate Full Stack Web Developer currently pursuing B.E. Computer Science Engineering 
+                            at LICET (Loyola-ICAM College of Engineering and Technology). I'm in my 3rd year of studies 
+                            and deeply fascinated by the intersection of web development, artificial intelligence, and 
+                            machine learning.
+                        </p>
+                        <p>
+                            My journey in technology started with curiosity about how websites work, which evolved into 
+                            a passion for creating full-scale applications. I specialize in both frontend and backend 
+                            development, with particular expertise in JavaScript ecosystems, Python frameworks, and 
+                            AI/ML implementations.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <div class="stat-number counter" data-target="15">0</div>
+                                <div class="stat-label">Projects Completed</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number counter" data-target="3">0</div>
+                                <div class="stat-label">Years Learning</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number counter" data-target="10">0</div>
+                                <div class="stat-label">Technologies</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-features">
+                        <div class="feature-card glass-card reveal-right hover-lift">
+                            <div class="feature-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <h4>Creative Problem Solver</h4>
+                            <p>I love tackling complex challenges and finding innovative solutions through code.</p>
+                        </div>
+                        <div class="feature-card glass-card reveal-right hover-lift" style="animation-delay: 0.2s;">
+                            <div class="feature-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <h4>Continuous Learner</h4>
+                            <p>Always exploring new technologies and staying updated with industry trends.</p>
+                        </div>
+                        <div class="feature-card glass-card reveal-right hover-lift" style="animation-delay: 0.4s;">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h4>Team Collaborator</h4>
+                            <p>Experienced in working with teams and contributing to collaborative projects.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <p class="section-subtitle">Technologies I work with</p>
+                </div>
+                <div class="skills-content">
+                    <div class="skills-category">
+                        <h3 class="category-title">Frontend Development</h3>
+                        <div class="skills-grid stagger-container">
+                            <div class="skill-card glass-card tilt-3d stagger-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-js-square"></i>
+                                </div>
+                                <h4>JavaScript (ES6+)</h4>
+                                <div class="skill-level">
+                                    <div class="skill-bar" data-level="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card glass-card tilt-3d stagger-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-react"></i>
+                                </div>
+                                <h4>React.js</h4>
+                                <div class="skill-level">
+                                    <div class="skill-bar" data-level="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card glass-card tilt-3d stagger-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-html5"></i>
+                                </div>
+                                <h4>HTML5 & CSS3</h4>
+                                <div class="skill-level">
+                                    <div class="skill-bar" data-level="95"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card glass-card tilt-3d stagger-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-sass"></i>
+                                </div>
+                                <h4>Sass/SCSS</h4>
+                                <div class="skill-level">
+                                    <div class="skill-bar" data-level="80"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h3 class="category-title">Backend Development</h3>
+                        <div class="skills-grid stagger-container">
+                            <div class="skill-card glass-card tilt-3d stagger-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-python"></i>
+                                </div>
+                                <h4>Python</h4>
+                                <div class="skill-level">
+                                    <div class="skill-bar" data-level="88"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card glass-card tilt-3d stagger-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-node-js"></i>
+                                </div>
+                                <h4>Node.js</h4>
+                                <div class="skill-level">
+                                    <div class="skill-bar" data-level="82"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card glass-card tilt-3d stagger-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-server"></i>
+                                </div>
+                                <h4>FastAPI & Django</h4>
+                                <div class="skill-level">
+                                    <div class="skill-bar" data-level="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card glass-card tilt-3d stagger-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <h4>MongoDB & PostgreSQL</h4>
+                                <div class="skill-level">
+                                    <div class="skill-bar" data-level="78"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h3 class="category-title">AI/ML & DevOps</h3>
+                        <div class="skills-grid stagger-container">
+                            <div class="skill-card glass-card tilt-3d stagger-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <h4>TensorFlow</h4>
+                                <div class="skill-level">
+                                    <div class="skill-bar" data-level="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card glass-card tilt-3d stagger-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-docker"></i>
+                                </div>
+                                <h4>Docker & Kubernetes</h4>
+                                <div class="skill-level">
+                                    <div class="skill-bar" data-level="70"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card glass-card tilt-3d stagger-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-git-alt"></i>
+                                </div>
+                                <h4>Git & GitHub</h4>
+                                <div class="skill-level">
+                                    <div class="skill-bar" data-level="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-card glass-card tilt-3d stagger-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-eye"></i>
+                                </div>
+                                <h4>Computer Vision</h4>
+                                <div class="skill-level">
+                                    <div class="skill-bar" data-level="72"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">Some of my recent work</p>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card glass-card tilt-3d hover-lift">
+                        <div class="project-image">
+                            <div style="height: 200px; background: linear-gradient(135deg, var(--purple-deep-magenta), var(--purple-ic-light)); display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="View Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="#" class="project-link" aria-label="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Part-Time Job Website</h3>
+                            <p class="project-description">
+                                A comprehensive job portal platform connecting employers with part-time job seekers. 
+                                Features user authentication, job posting, application management, and real-time notifications.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card glass-card tilt-3d hover-lift">
+                        <div class="project-image">
+                            <div style="height: 200px; background: linear-gradient(135deg, var(--navy-dark), var(--purple-very-dark)); display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                                <i class="fas fa-user-check"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="View Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="#" class="project-link" aria-label="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Face Recognition System</h3>
+                            <p class="project-description">
+                                Real-time face detection and recognition system using advanced computer vision algorithms. 
+                                Implements deep learning models for accurate identification and authentication.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">OpenCV</span>
+                                <span class="tech-tag">TensorFlow</span>
+                                <span class="tech-tag">Flask</span>
+                                <span class="tech-tag">NumPy</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card glass-card tilt-3d hover-lift">
+                        <div class="project-image">
+                            <div style="height: 200px; background: linear-gradient(135deg, var(--purple-very-dark), var(--navy-medium)); display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="View Live Demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="#" class="project-link" aria-label="View Source Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Deepfake Detection System</h3>
+                            <p class="project-description">
+                                AI-powered deepfake detection system that analyzes video content to identify 
+                                manipulated media. Uses state-of-the-art deep learning techniques for high accuracy.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Deep Learning</span>
+                                <span class="tech-tag">Computer Vision</span>
+                                <span class="tech-tag">PyTorch</span>
+                                <span class="tech-tag">FastAPI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Education & Certifications</h2>
+                    <p class="section-subtitle">My academic journey and achievements</p>
+                </div>
+                <div class="education-content">
+                    <div class="education-timeline reveal-left">
+                        <div class="timeline-item glass-card tilt-3d hover-lift">
+                            <div class="timeline-date">2023 - 2027</div>
+                            <div class="timeline-content">
+                                <h3>Bachelor of Engineering - Computer Science</h3>
+                                <h4>LICET (Loyola-ICAM College of Engineering and Technology)</h4>
+                                <p>Currently in 3rd year, specializing in software development, data structures, 
+                                   algorithms, and artificial intelligence. Maintaining excellent academic performance 
+                                   while actively participating in coding competitions and technical workshops.</p>
+                                <div class="education-highlights">
+                                    <span class="highlight-tag">Current CGPA: 8.5+</span>
+                                    <span class="highlight-tag">Dean's List</span>
+                                    <span class="highlight-tag">Programming Club Member</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="certifications-grid reveal-right">
+                        <h3 class="subsection-title">Certifications & Workshops</h3>
+                        <div class="cert-grid stagger-container">
+                            <div class="cert-card glass-card tilt-3d hover-lift stagger-item">
+                                <div class="cert-icon">
+                                    <i class="fab fa-python"></i>
+                                </div>
+                                <h4>Python Development</h4>
+                                <p>Advanced Python programming and frameworks</p>
+                                <div class="cert-badge">Certified</div>
+                            </div>
+                            <div class="cert-card glass-card tilt-3d hover-lift stagger-item">
+                                <div class="cert-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <h4>Machine Learning</h4>
+                                <p>ML algorithms and TensorFlow implementation</p>
+                                <div class="cert-badge">Certified</div>
+                            </div>
+                            <div class="cert-card glass-card tilt-3d hover-lift stagger-item">
+                                <div class="cert-icon">
+                                    <i class="fab fa-js-square"></i>
+                                </div>
+                                <h4>JavaScript Mastery</h4>
+                                <p>Modern JavaScript and frontend frameworks</p>
+                                <div class="cert-badge">Certified</div>
+                            </div>
+                            <div class="cert-card glass-card tilt-3d hover-lift stagger-item">
+                                <div class="cert-icon">
+                                    <i class="fab fa-docker"></i>
+                                </div>
+                                <h4>DevOps & Docker</h4>
+                                <p>Container technologies and deployment</p>
+                                <div class="cert-badge">Certified</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Let's connect and build something amazing together</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info reveal-left">
+                        <div class="contact-card glass-card tilt-3d hover-lift">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h4>Phone</h4>
+                            <a href="tel:+917305117609" class="contact-link">+91 7305117609</a>
+                        </div>
+                        <div class="contact-card glass-card tilt-3d hover-lift">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h4>Email</h4>
+                            <a href="mailto:nerainprakash.27csb@licet.ac.in" class="contact-link">nerainprakash.27csb@licet.ac.in</a>
+                        </div>
+                        <div class="contact-card glass-card tilt-3d hover-lift">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/i-j-nerain-prakash-904538291/" target="_blank" rel="noopener noreferrer" class="contact-link">
+                                linkedin.com/in/i-j-nerain-prakash-904538291
+                            </a>
+                        </div>
+                        <div class="contact-card glass-card tilt-3d hover-lift">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h4>Location</h4>
+                            <span class="contact-text">Chennai, Tamil Nadu, India</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container reveal-right">
+                        <form class="contact-form glass-card tilt-3d" id="contact-form">
+                            <h3>Send me a message</h3>
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary pulse-on-hover">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 Nerain Prakash I J. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/nerainprakash" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/i-j-nerain-prakash-904538291/" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:nerainprakash.27csb@licet.ac.in" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/utils.js"></script>
+</body>
+</html>
